@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512">
+  <title>Forgotten Mines • Lamp in the dark</title>
+  <defs>
+    <linearGradient id="deep" gradientTransform="rotate(90 .5 .5)">
+      <stop stop-color="#080d28"/><stop offset=".6" stop-color="#2d1450"/><stop offset="1" stop-color="#090e24"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".4" r=".58">
+      <stop stop-color="#7affff" stop-opacity=".8"/><stop offset=".86" stop-color="#197da5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lamp" x2=".3" y2="1">
+      <stop stop-color="white"/><stop offset=".6" stop-color="#cdffff"/><stop offset="1" stop-color="#4ae6ff"/>
+    </linearGradient>
+    <g id="night">
+      <path fill="#252659" d="M0 0H180L109 33L84 169L67 62L33 122L0 108Z"/>
+      <path fill="#101433" d="M0 0H189L68 44L54 110L30 93L0 177Z"/>
+      <path fill="#6d379b" d="M0 459L3 305L45 347L89 465Z"/>
+      <path fill="#b599ff" d="M3 305L45 347L52 404L35 359Z"/>
+      <path fill="#7641c0" d="M49 498L57 392L93 331L133 436L116 512Z"/>
+      <path fill="#411674" d="M93 331L133 436L116 512L89 398Z"/>
+      <path fill="#c687ff" d="M93 331L89 398L57 392Z"/>
+      <path fill="#16132e" d="M0 399L32 436L51 426L88 473L162 431L193 476L299 512H0Z"/>
+      <path fill="#789bf3" d="M97 114L103 128L115 133L103 138L97 152L92 138L80 133L92 128Z"/>
+      <path fill="#b5e6ed" d="M153 38L157 47L165 51L157 55L153 64L150 55L141 51L150 47Z"/>
+    </g>
+    <g id="ear">
+      <path fill="#090c22" d="M140 222L76 210L51 223L36 266L47 301L80 331L139 322Z"/>
+      <path fill="#7861ae" d="M136 235L81 223L61 235L49 268L60 295L84 317L138 307Z"/>
+      <path fill="#3e315e" d="M136 253L83 237L64 264L87 303L131 294Z"/>
+      <path fill="#e46a55" d="M115 258L85 247L72 267L93 294L120 289Z"/>
+    </g>
+    <g id="eye">
+      <path fill="#0d102c" d="M144 235L238 262L229 301L189 323L148 296L133 268Z"/>
+      <path fill="#fa4553" d="M156 257L225 276L207 298L176 296L158 278Z"/>
+      <path fill="#ffc45f" d="M163 265L216 280L203 289L181 288Z"/>
+      <path fill="#fff5a7" d="M187 274L206 280L195 286L187 283Z"/>
+    </g>
+    <g id="helmet">
+      <path fill="#f3a721" d="M255 78L190 86L144 118L122 165L120 194L255 171Z"/>
+      <path fill="#ffc64a" d="M203 85L153 114L126 162L172 143Z"/>
+      <path fill="#fff2ac" d="M155 111L201 87L185 106L140 137Z"/>
+      <path fill="#dd6b29" d="M131 176L205 159L205 178L130 190Z"/>
+      <path fill="#e56526" d="M144 150L163 143L158 159L139 164Z"/>
+    </g>
+  </defs>
+  <g id="cave">
+    <path fill="url(#deep)" d="M0 0H512V512H0Z"/>
+    <path fill="url(#glow)" d="M0 0H512V512H0Z"/>
+    <use xlink:href="#night"/><use xlink:href="#night" transform="translate(512) scale(-1 1)"/>
+    <path fill="#73fff5" d="M43 155L48 169L61 173L48 179L43 191L38 179L25 173L38 169Z"/>
+    <path fill="#f590f0" d="M408 378L413 392L426 396L413 402L408 414L403 402L390 396L403 392Z"/>
+  </g>
+  <g id="monkey">
+    <use xlink:href="#ear"/><use xlink:href="#ear" transform="translate(512) scale(-1 1)"/>
+    <path fill="#080d22" d="M110 189L402 189L421 276L398 357L346 422L256 459L166 422L114 357L91 276Z"/>
+    <path fill="#483969" d="M110 210L392 199L407 268L387 350L330 409L256 436L185 409L123 342L105 274Z"/>
+    <path fill="#7d64ad" d="M110 210L260 201L247 421L153 368L124 344L105 274Z"/>
+    <path fill="#ae83d2" d="M110 210L153 225L119 274L141 329L114 305L105 274Z"/>
+    <path fill="#342846" d="M153 225L256 202L359 222L389 262L351 334L330 409L253 397L179 378L122 274Z"/>
+    <path fill="#8e6399" d="M153 225L256 260L359 222L381 239L356 253L254 291L150 254L122 274Z"/>
+    <use xlink:href="#eye"/><use xlink:href="#eye" transform="translate(512) scale(-1 1)"/>
+    <path fill="#100d23" d="M169 324L217 296L256 289L295 296L343 324L352 376L320 410L256 428L192 410L160 376Z"/>
+    <path fill="#f18b64" d="M182 333L230 302L280 302L333 332L339 371L314 398L256 416L198 397L173 369Z"/>
+    <path fill="#ffbc89" d="M182 333L230 302L280 302L315 329L269 354L177 348Z"/>
+    <path fill="#c6574e" d="M334 331L339 371L314 398L257 414L249 393L306 365Z"/>
+    <path fill="#351937" d="M219 317L240 321L244 334L224 330ZM293 317L272 321L268 334L288 330Z"/>
+    <path fill="#341c36" d="M190 354L224 361L270 361L313 349L301 369L273 381L220 380Z"/>
+    <path fill="#fff8d1" d="M198 358L214 361L210 374ZM288 357L306 353L294 372Z"/>
+    <path fill="#090e21" d="M89 196L108 174L122 130L161 85L226 62L302 62L363 91L398 139L404 174L427 196L423 228L354 236L256 233L158 236L89 228Z"/>
+    <use xlink:href="#helmet"/><use xlink:href="#helmet" transform="translate(512) scale(-1 1)"/>
+    <path fill="#dd5e29" d="M99 199L160 177L256 168L352 177L414 199L408 216L256 208L104 216Z"/>
+    <path fill="#ffcc4b" d="M99 199L160 177L256 168L352 177L414 199L350 193L256 186L159 193Z"/>
+    <path fill="#ffeb99" d="M99 199L160 177L231 170L148 190Z"/>
+    <path fill="#13122e" d="M213 78L231 54L281 54L299 78L316 129L305 167L278 191H234L207 167L196 129Z"/>
+    <circle fill="#5e6b93" cx="256" cy="128" r="51"/>
+    <circle fill="#123557" cx="256" cy="128" r="44"/>
+    <circle fill="url(#lamp)" cx="256" cy="128" r="37"/>
+    <path fill="white" d="M256 77L266 119L303 127L266 137L256 179L246 137L209 127L246 119Z"/>
+  </g>
+</svg>

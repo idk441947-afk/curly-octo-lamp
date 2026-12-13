@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 26
+  productGUID: 0139a6aa35144871a296c7c907d4faf0
+  defaultScreenOrientation: 3
+  companyName: Forgotten Mines
+  productName: 'Monkey Nightmare: The Forgotten Mines'
+  m_ShowUnitySplashScreen: 1
+  m_ShowUnitySplashLogo: 1
+  m_ActiveColorSpace: 1
+  m_MTRendering: 1
+  defaultScreenWidth: 1440
+  defaultScreenHeight: 900
+  use32BitDisplayBuffer: 1
+  androidStartInFullscreen: 1
+  androidRenderOutsideSafeArea: 1
+  androidBlitType: 0
+  androidResizableWindow: 0
+  androidUseSwappy: 0
+  androidShowActivityIndicatorOnLoading: -1
+  bundleVersion: 1.0.0
+  applicationIdentifier:
+    Android: com.forgottenmines.monkeynightmare
+    Standalone: com.forgottenmines.monkeynightmare
+  overrideDefaultApplicationIdentifier: 1
+  AndroidBundleVersionCode: 1
+  AndroidMinSdkVersion: 29
+  AndroidTargetSdkVersion: 34
+  AndroidPreferredInstallLocation: 1
+  AndroidTargetArchitectures: 2
+  AndroidBuildApkPerCpuArchitecture: 0
+  AndroidUseCustomKeystore: 0
+  AndroidMinifyRelease: 0
+  AndroidMinifyDebug: 0
+  ForceInternetPermission: 0
+  ForceSDCardPermission: 0
+  useAPKExpansionFiles: 0
+  stripEngineCode: 1
+  StripUnusedMeshComponents: 0
+  m_BuildTargetBatching:
+  - m_BuildTarget: Android
+    m_StaticBatching: 1
+    m_DynamicBatching: 1
+  m_BuildTargetGraphicsAPIs:
+  - m_BuildTarget: AndroidPlayer
+    m_APIs: 15000000
+    m_Automatic: 0
+  m_BuildTargetVRSettings: []
+  scriptingBackend:
+    Android: 1
+  managedStrippingLevel:
+    Android: 4
+  scriptingRuntimeVersion: 1
+  gcIncremental: 1
+  allowUnsafeCode: 0
+  activeInputHandler: 1
+  cloudProjectId:
+  projectName: MonkeyNightmare
+  organizationId:
+  m_BuildTargetIcons:
+  - m_BuildTarget:
+    m_Icons:
+    - serializedVersion: 2
+      m_Icon: {fileID: 2800000, guid: 0ca1fe21ca984bee9375c2cb187bc2a8, type: 3}
+      m_Width: 128
+      m_Height: 128
+      m_Kind: 0
